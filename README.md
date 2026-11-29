@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## A Las Vegas investor piled sand onto a Pacific reef to declare a tax-free republic; Tonga claimed the reef months later and dismantled its structures
-A Las Vegas developer tried to establish a tax-free republic on Minerva Reef in 1972, but Tonga annexed it and dismantled its structures.  | World News
-[Read more](https://www.hindustantimes.com/world-news/a-las-vegas-investor-piled-sand-onto-a-pacific-reef-to-declare-a-tax-free-republic-tonga-claimed-the-reef-months-later-and-dismantled-its-structures-101795773027785.html)
+## Punjab: ED attaches ₹254-crore assets of realty developer as CLU fraud probe deepens
+The attached properties are held by real-estate developer Ajay Sehgal, his brothers and other family members, through their realty entities, including M/s Indian Co-operative House Building Society (ICHBS) Limited and M/s ABS Townships Private Limited (formerly M/s VRS Townships Pvt Ltd)
+[Read more](https://www.hindustantimes.com/cities/chandigarh-news/punjab-ed-attaches-254-crore-assets-of-realty-developer-as-clu-fraud-probe-deepens-101795891272664.html)
 
 
 
-Last updated: 2026-11-28 19:45:43
+Last updated: 2026-11-29 08:12:53
