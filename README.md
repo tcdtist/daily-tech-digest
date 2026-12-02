@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Where Winds Meet to Launch 'Jiangnan' Expansion on December 25
-NetEase Games and its subsidiary developer Everstone Studio will launch the 'Jiangnan' expansion for the wuxia game 'Where Winds Meet' worldwide on December 25.
-[Read more](https://www.invenglobal.com/articles/29307/where-winds-meet-to-launch-jiangnan-expansion-on-december-25)
+## Sault port developer sees strong commercial demand
+Modern port facilities could handle 2.4 million tonnes of cargo annually
+[Read more](https://www.sootoday.com/local-news/sault-port-developer-sees-strong-commercial-demand-13080305)
 
 
 
-Last updated: 2026-12-01 16:55:32
+Last updated: 2026-12-02 10:29:41
