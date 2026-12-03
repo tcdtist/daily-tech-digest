@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## ‘Barbie’ house brings boutique tiny home living to York
-A tiny home fit for the Lowcountry is listed for sale in York, and it may be the first of several in a new tiny home community. Here’s what developer and realtor Amy Hutchins had to say about her building plans.
-[Read more](https://www.postandcourier.com/york-county/news/barbie-house-york-tiny-home/article_12640c4c-778c-4d27-a8b9-53a5674a8a5f.html)
+## RERA fines developer for selling plots beforeregistration, gives 6 months to finish layout
+Telangana RERA fines Sai Surya Developers ₹3.6 lakh for selling Green Meadows plots before registration, orders layout completion in 6 months and HMDA probe.
+[Read more](https://timesofindia.indiatimes.com/city/hyderabad/rera-fines-developer-for-selling-plots-beforeregistration-gives-6-months-to-finish-layout/articleshow/136388637.cms)
 
 
 
-Last updated: 2026-12-02 22:17:10
+Last updated: 2026-12-03 14:48:28
