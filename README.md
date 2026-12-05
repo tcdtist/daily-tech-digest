@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Puravankara eyes INR 650 crore GDV from new luxury residential project in North Bengaluru
-Real estate developer Puravankara Limited is set to launch Purva Horizon, a luxury residential project with an estimated gross development value (GDV) of ₹650 crore, on December 5. Spread across three acres at Kalyan Nagar on Hennur Main Road in North Bengaluru, the project will offer 192 residences, and prices start at ₹2.8 crore. The development has a total saleable area of approximately 0.44 million sq. ft. (msft), with around 82% of the project area earmarked for open spaces.
-[Read more](https://www.devdiscourse.com/article/business/4016417-puravankara-eyes-inr-650-crore-gdv-from-new-luxury-residential-project-in-north-bengaluru)
+## Rockstar's GTA VI criticized in China over Taiwan flag inclusion
+The depiction of Taiwan's flag in Grand Theft Auto VI has ignited a backlash in China, with gamers and state media demanding the game's developer address the issue.
+[Read more](https://www.newsbytesapp.com/news/world/rockstars-gta-vi-criticized-in-china-over-taiwan-flag-inclusion/tldr)
 
 
 
-Last updated: 2026-12-04 20:33:10
+Last updated: 2026-12-05 08:41:44
