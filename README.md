@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## A North Carolina homeowner bought about 60 loads of dirt for $12,000 to combat flooding and was fined $3,047.50 over a retaining wall; an appeals court has now reopened her claims against a developer
-A North Carolina homeowner who spent $12,000 buying approximately 60 loads of dirt to raise her yard and tackle persistent flooding has won a fresh
-[Read more](https://timesofindia.indiatimes.com/world/us/a-north-carolina-homeowner-bought-about-60-loads-of-dirt-for-12000-to-combat-flooding-and-was-fined-3047-50-over-a-retaining-wall-an-appeals-court-has-now-reopened-her-claims-against-a-developer/articleshow/136445455.cms)
+## Taiwan flag in GTA VI stirs Chinese debate, Thai gamers poke fun
+The appearance of Taiwan's flag in Grand Theft Auto VI has become a talking point among Chinese gamers, with criticism of US developer Rockstar Games and calls to boycottt the title, which is illegal in China anyway.
+[Read more](https://www.bangkokpost.com/life/tech/3367435/taiwan-flag-in-gta-vi-stirs-chinese-debate-thai-gamers-poke-fun)
 
 
 
-Last updated: 2026-12-06 08:27:23
+Last updated: 2026-12-06 20:09:18
