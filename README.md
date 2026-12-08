@@ -2,10 +2,11 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## watchOS Can Now Run on the iPod Nano
-Porting operating systems to the iPod nano is a popular developer activity right now, and watchOS is the latest OS to run on Apple's tiny touchscreen iPod.
-[Read more](https://www.macrumors.com/2026/12/07/watchos-ipod-nano/)
+## Channel 4 star pocketed £2.3m after swindling wealthy businesswoman pal in luxury home renting scam
+A CHANNEL 4 star pocketed £2.3million after conning a wealthy businesswoman in a luxury home renting scam.
+Former multimillionaire developer...
+[Read more](https://www.thesun.co.uk/tv/41303989/channel-4-star-pocketed-millions-rent-scam/)
 
 
 
-Last updated: 2026-12-08 11:32:25
+Last updated: 2026-12-08 23:21:39
