@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Dixon council opens Gateway site potential to quick-service auto shops
-The Dixon City Council on Nov. 16 amended its agreement with the developer of Dixon’s major economic development near Interstate 88 to allow a quick-service automotive shop to join the area's growing array of businesses.
-[Read more](https://www.shawlocal.com/sauk-valley/2026/12/09/dixon-council-opens-gateway-site-potential-to-quick-service-auto-shops/)
+## Elmhurst Council Rejects Townhomes After Lower Panels' Split Rulings
+The developer argued the complex would not change the neighborhood's character and feel.
+[Read more](https://patch.com/illinois/elmhurst/elmhurst-council-rejects-townhomes-after-lower-panels-split-rulings)
 
 
 
-Last updated: 2026-12-09 12:13:49
+Last updated: 2026-12-10 02:41:45
