@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## 'Special Force' Developer Dragonfly Requests Appeal to Prevent Delisting
-Dragonfly, a first-generation game developer best known for 'Special Force', has entered an appeal process to prevent its expulsion from the KOSDAQ market.
-[Read more](https://www.invenglobal.com/articles/29800/special-force-developer-dragonfly-requests-appeal-to-prevent-delisting)
+## Celebrity Chef Pierce Abernathy Signs With Range Media Partners
+The recipe developer and model based in Brooklyn, New York will be represented by the agency’s Range Culinary division.
+[Read more](https://www.hollywoodreporter.com/business/business-news/pierce-abernathy-range-media-1236770738/)
 
 
 
-Last updated: 2026-12-10 14:57:56
+Last updated: 2026-12-11 05:35:51
