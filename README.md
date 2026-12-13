@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU
-A developer has recreated Counter-Strike 2 from scratch, achieving 945,000 FPS across parallel simulations on a single NVIDIA RTX PRO 6000 GPU.
-[Read more](https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/)
+## Bombay HC Protects Woman’s Claim To 302 Sq Ft Flat In Ghatkopar Redevelopment Dispute
+The Bombay High Court protected Jagruti Sanghvi’s claim to a promised 302 sq ft flat in a Ghatkopar redevelopment project, observing that the developer cannot evade its obligation because other flats have been allotted. It gave her seven days to inspect an alternative flat and directed valuation of a comparable property if she declines it.
+[Read more](https://www.freepressjournal.in/mumbai/bombay-hc-protects-womans-claim-to-302-sq-ft-flat-in-ghatkopar-redevelopment-dispute)
 
 
 
-Last updated: 2026-12-13 04:07:39
+Last updated: 2026-12-13 14:02:30
