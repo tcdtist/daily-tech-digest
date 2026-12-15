@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Fugitive Iowa developer Daniel Pettit arrested by police in Thailand
-Missing since 2024, former Johnston developer Daniel Pettit, accused in numerous civil fraud cases, has been arrested in Thailand and deported.
-[Read more](https://www.desmoinesregister.com/story/news/crime-and-courts/2026/12/14/johnston-developer-daniel-pettit-arrested-thailand/93229060007/)
+## 'Moondrop Antiquarian Books', the Gyaru Mage Clan Recovering Grimoires
+🎮GAME INFO Game Title: Astrae Oratio Developer: Dynamis One / NC Platform: Android, iOS Popular Tags: #Subculture #Shindenki #MagicalGirl #UrbanLegend 'Moondrop Antiquarian Books' ...
+[Read more](https://www.invenglobal.com/articles/30003/moondrop-antiquarian-books-the-gyaru-mage-clan-recovering-grimoires)
 
 
 
-Last updated: 2026-12-15 09:50:50
+Last updated: 2026-12-15 19:57:17
