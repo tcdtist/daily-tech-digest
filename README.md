@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Riot Games Announces 2027 TFT Roadmap
-Press Release - Riot Games has revealed the 2027 content roadmap for Teamfight Tactics (TFT). The year's first set will feature a food theme, while the developer maintains the 'Unlock' system and pursues optimization across PC and mobile.
-[Read more](https://www.invenglobal.com/articles/29936/riot-games-announces-2027-tft-roadmap)
+## Fugitive Iowa developer Daniel Pettit arrested by police in Thailand
+Missing since 2024, former Johnston developer Daniel Pettit, accused in numerous civil fraud cases, has been arrested in Thailand and deported.
+[Read more](https://www.desmoinesregister.com/story/news/crime-and-courts/2026/12/14/johnston-developer-daniel-pettit-arrested-thailand/93229060007/)
 
 
 
-Last updated: 2026-12-14 15:08:59
+Last updated: 2026-12-15 09:50:50
