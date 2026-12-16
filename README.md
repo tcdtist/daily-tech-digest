@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Location of what could be Derbyshire’s first data centre confirmed
-A developer is targeting agricultural land around a former power station, stretching hundreds of acres
-[Read more](https://www.derbytelegraph.co.uk/news/local-news/location-what-could-derbyshires-first-11281387)
+## Peru to try to un-snarl traffic near Hy-Vee
+Got a New Year’s resolution? In Peru, the resolution is to find a developer for property north of Hy-Vee – after they’ve un-snarled the traffic at Midtown Road and Plaza Drive.
+[Read more](https://www.shawlocal.com/illinois-valley/2026/12/16/peru-to-try-to-un-snarl-traffic-near-hy-vee/)
 
 
 
-Last updated: 2026-12-16 05:45:07
+Last updated: 2026-12-16 12:00:22
