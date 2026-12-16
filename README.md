@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Peru to try to un-snarl traffic near Hy-Vee
-Got a New Year’s resolution? In Peru, the resolution is to find a developer for property north of Hy-Vee – after they’ve un-snarled the traffic at Midtown Road and Plaza Drive.
-[Read more](https://www.shawlocal.com/illinois-valley/2026/12/16/peru-to-try-to-un-snarl-traffic-near-hy-vee/)
+## DARGLOBAL AND FENDI CASA BRING ITALIAN CRAFTSMANSHIP TO DIRIYAH WITH AN EXCLUSIVE COLLECTION OF SEVEN MANSIONS
+/PRNewswire/ -- DarGlobal, the London-listed international luxury real estate developer, and FENDI Casa have unveiled DarGlobal Mansions Interiors by FENDI...
+[Read more](https://www.prnewswire.co.uk/news-releases/darglobal-and-fendi-casa-bring-italian-craftsmanship-to-diriyah-with-an-exclusive-collection-of-seven-mansions-302969052.html)
 
 
 
-Last updated: 2026-12-16 12:00:22
+Last updated: 2026-12-16 20:55:01
