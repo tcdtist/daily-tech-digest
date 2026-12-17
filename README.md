@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## A $26 Billion Placement Puts Five Chip Names Inside the Claude Developer's Nasdaq Debut
-AUSTIN, Texas, Dec. 16, 2026 /CNW/ -- Chip Stocks News Commentary - Anthropic has been in the headlines since its shares began trading on the Nasdaq under
-[Read more](https://www.brantfordexpositor.ca/press-releases/pr-newswire/a-26-billion-placement-puts-five-chip-names-inside-the-claude-developers-nasdaq-debut/)
+## Dorset developer building four new homes in Marshwood
+Four homes are being built in Marshwood, Dorset, by HRG Services, alongside plans for a village shop and car park, with dormice protection required.
+[Read more](https://www.bournemouthecho.co.uk/news/26822176.dorset-developer-building-four-new-homes-marshwood/)
 
 
 
-Last updated: 2026-12-17 06:49:29
+Last updated: 2026-12-17 17:48:30
