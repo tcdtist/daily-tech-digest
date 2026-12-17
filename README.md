@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## DARGLOBAL AND FENDI CASA BRING ITALIAN CRAFTSMANSHIP TO DIRIYAH WITH AN EXCLUSIVE COLLECTION OF SEVEN MANSIONS
-/PRNewswire/ -- DarGlobal, the London-listed international luxury real estate developer, and FENDI Casa have unveiled DarGlobal Mansions Interiors by FENDI...
-[Read more](https://www.prnewswire.co.uk/news-releases/darglobal-and-fendi-casa-bring-italian-craftsmanship-to-diriyah-with-an-exclusive-collection-of-seven-mansions-302969052.html)
+## A $26 Billion Placement Puts Five Chip Names Inside the Claude Developer's Nasdaq Debut
+AUSTIN, Texas, Dec. 16, 2026 /CNW/ -- Chip Stocks News Commentary - Anthropic has been in the headlines since its shares began trading on the Nasdaq under
+[Read more](https://www.brantfordexpositor.ca/press-releases/pr-newswire/a-26-billion-placement-puts-five-chip-names-inside-the-claude-developers-nasdaq-debut/)
 
 
 
-Last updated: 2026-12-16 20:55:01
+Last updated: 2026-12-17 06:49:29
