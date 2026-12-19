@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## OpenAI Skydive hits Android via unofficial ports
-OpenAI has not officially released Skydive on Android—Skydive launched on December 14, 2026 as a desktop/Mac-first computer-use agent, while Android users have only seen unofficial developer...
-[Read more](https://www.thenews.com.pk/latest/1428221-openai-skydive-hits-android-via-unofficial-ports)
+## Aboitiz Economic estates named best industrial developer in Asia for the fifth time
+Aboitiz Economic estates named best industrial developer in Asia for the fifth time
+[Read more](https://www.manilatimes.net/2026/12/19/tmt-newswire/aboitiz-economic-estates-named-best-industrial-developer-in-asia-for-the-fifth-time/2494713)
 
 
 
-Last updated: 2026-12-19 05:52:28
+Last updated: 2026-12-19 16:47:44
