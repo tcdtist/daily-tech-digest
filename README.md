@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Aboitiz Economic estates named best industrial developer in Asia for the fifth time
-Aboitiz Economic estates named best industrial developer in Asia for the fifth time
-[Read more](https://www.manilatimes.net/2026/12/19/tmt-newswire/aboitiz-economic-estates-named-best-industrial-developer-in-asia-for-the-fifth-time/2494713)
+## Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'
+Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong
+[Read more](https://www.polygon.com/indie-release-date-gta-6-murals/)
 
 
 
-Last updated: 2026-12-19 16:47:44
+Last updated: 2026-12-20 05:49:35
