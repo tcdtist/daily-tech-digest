@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'
-Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong
-[Read more](https://www.polygon.com/indie-release-date-gta-6-murals/)
+## Application to add 73 more new homes to complete unfinished Millers Retreat estate in Walmer revealed following collapse of developer Sunningdale House
+Plans to increase the number of new homes by almost two-thirds on a half-finished housing estate have sparked widespread concerns.
+[Read more](https://www.kentonline.co.uk/deal/news/our-roads-are-still-not-finished-and-now-they-want-to-exp-348611/)
 
 
 
-Last updated: 2026-12-20 05:49:35
+Last updated: 2026-12-20 17:03:21
