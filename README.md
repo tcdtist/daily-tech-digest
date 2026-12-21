@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Application to add 73 more new homes to complete unfinished Millers Retreat estate in Walmer revealed following collapse of developer Sunningdale House
-Plans to increase the number of new homes by almost two-thirds on a half-finished housing estate have sparked widespread concerns.
-[Read more](https://www.kentonline.co.uk/deal/news/our-roads-are-still-not-finished-and-now-they-want-to-exp-348611/)
+## BMC issues stop-work notice to Bandra developer after viral midnight construction video
+The civic body has also directed the developer to submit, within three days, an explanation for carrying out work beyond the permitted hours, along with a fresh registered undertaking assuring that no construction activity will be undertaken outside the stipulated 6am-to-10pm window. | Mumbai news
+[Read more](https://www.hindustantimes.com/cities/mumbai-news/bmc-issues-stop-work-notice-to-bandra-developer-after-viral-midnight-construction-video-101797787021632.html)
 
 
 
-Last updated: 2026-12-20 17:03:21
+Last updated: 2026-12-21 06:44:07
