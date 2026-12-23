@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Fusion Developer Achieves Major Scientific Milestone During Its First Year on Nasdaq
-Issued on behalf of General Fusion Group Ltd.VANCOUVER, British Columbia, Dec. 22, 2026 (GLOBE NEWSWIRE) -- USA News Group News Commentary - For years,
-[Read more](https://www.brantfordexpositor.ca/press-releases/globe-newswire/fusion-developer-achieves-major-scientific-milestone-during-its-first-year-on-nasdaq/)
+## Ruling in financial fraud case: NCLT orders DS Kulkarni family to pay Rs 206.5 crore
+The NCLT ordered three DS Kulkarni family members to pay ₹206.53 crore jointly or severally. The tribunal found they knowingly joined fraudulent affairs and diverted funds from the Pune-based developer. A ministry investigation began in 2018, and the SFIO reported financial irregularities the following year. Investigators estimated ₹300.62 crore siphoned off and questioned use of ₹111.69 crore raised through debentures. SFIO traced ₹185.
+[Read more](https://economictimes.indiatimes.com/news/india/ruling-in-financial-fraud-case-nclt-orders-ds-kulkarni-family-to-pay-rs-206-5-crore/articleshow/136960624.cms)
 
 
 
-Last updated: 2026-12-22 18:58:45
+Last updated: 2026-12-23 06:48:46
