@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## State seeks developer for 1,500 new student beds in Dublin and Galway
-Beds across Dublin and Galway are latest phase in project to tackle student accommodation crisis
-[Read more](https://www.irishtimes.com/ireland/education/2026/12/23/state-seeks-developer-for-1500-new-student-beds/)
+## Halo: Campaign Evolved's anti-cheat update broke its fan-made multiplayer mod. It is back with 55 maps and split-screen
+Despite Halo: Campaign Evolved's latest update disrupting modding, one developer has managed to get multiplayer working again.
+[Read more](https://www.windowscentral.com/gaming/halo/halo-campaign-evolved-mjolnir-core-multiplayer-mod-returns)
 
 
 
-Last updated: 2026-12-23 18:51:26
+Last updated: 2026-12-24 06:57:33
