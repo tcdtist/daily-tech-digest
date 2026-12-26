@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Year-ender 2026: Maharashtra tightens housing society redevelopment rules, mandates stricter consent and developer selection norms
-In 2026, Maharashtra tightened norms for member consent, developer selection and project timelines to curb conflict of interest in redevelopment projects | Real Estate News
-[Read more](https://www.hindustantimes.com/real-estate/yearender-2026-maharashtra-tightens-housing-society-redevelopment-rules-mandates-stricter-consent-and-developer-selection-norms-101798176845373.html)
+## Indie Dev Showcases Real-Time Neural Path Tracing at 60 FPS on an RTX 4070 Using Tiny Neural Networks
+Indie developer FrostPunchGames showcases Neushade, a neural rendering game engine delivering real-time path tracing at 60 FPS on an RTX 4070.
+[Read more](https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/)
 
 
 
-Last updated: 2026-12-25 18:32:16
+Last updated: 2026-12-26 06:55:07
