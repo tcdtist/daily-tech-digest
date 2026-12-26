@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Indie Dev Showcases Real-Time Neural Path Tracing at 60 FPS on an RTX 4070 Using Tiny Neural Networks
-Indie developer FrostPunchGames showcases Neushade, a neural rendering game engine delivering real-time path tracing at 60 FPS on an RTX 4070.
-[Read more](https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/)
+## Japan residents sue GLP to halt data centre project, first suit against developer
+JAPAN-DATACENTRE/GLP-LAWSUIT (CORRECTED, PIX):CORRECTED-Japan residents sue GLP to halt data centre project, first suit against developer
+[Read more](https://www.livemint.com/companies/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer-11798256147161.html)
 
 
 
-Last updated: 2026-12-26 06:55:07
+Last updated: 2026-12-26 17:31:03
