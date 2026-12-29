@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Philadelphia buys old Inquirer building from Bart Blatstein as lawsuit continues
-The city dropped its request that a judge force Bart Blatstein to complete the sale, but a lawsuit accusing the developer of a costly delay in closing on the North Broad Street property is ongoing.
-[Read more](https://www.inquirer.com/news/philadelphia/400-north-broad-inquirer-building-police-headquarters-blatstein-lawsuit-20261228.html)
+## Worthing empty warehouse site sold for redevelopment
+Worthing Borough Council has sold the site at 30 Woods Way, Goring Business Park, to a Sussex property developer for £830,000.
+[Read more](https://www.theargus.co.uk/news/26846223.worthing-empty-warehouse-site-sold-redevelopment/)
 
 
 
-Last updated: 2026-12-29 07:50:41
+Last updated: 2026-12-29 19:46:20
