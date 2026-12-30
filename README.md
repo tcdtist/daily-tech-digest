@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Worthing empty warehouse site sold for redevelopment
-Worthing Borough Council has sold the site at 30 Woods Way, Goring Business Park, to a Sussex property developer for £830,000.
-[Read more](https://www.theargus.co.uk/news/26846223.worthing-empty-warehouse-site-sold-redevelopment/)
+## County asks developer to reconsider Blackfoot gravel pit
+“Legal counsel has informed us that Riverside Contracting almost assuredly has a vested right to do what they are proposing to do,” Commissioner Strohmaier said.
+[Read more](https://missoulian.com/news/local/article_77402552-ca9a-4a29-828f-c5f100c4b1d6.html)
 
 
 
-Last updated: 2026-12-29 19:46:20
+Last updated: 2026-12-30 07:32:14
