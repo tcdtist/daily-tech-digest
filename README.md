@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Google Says Hacker Stole Gemini AI Code in Cloud Breach
-Google has disclosed that hackers broke into one of its cloud-testing environments and stole copies of code for its Gemini 4 Hydrogen and Gemini 4 Carbon AI models, in what the company described as one of the first known successful attacks of its kind on a major AI developer.
-[Read more](https://www.breitbart.com/tech/2026/12/30/google-says-hacker-stole-gemini-ai-code-in-cloud-breach/)
+## GitHub patches flaw that could have let hackers compromise some Actions workflows
+GitHub had a close call with a security flaw that could have let hackers get into some developer projects. The company says it spotted the flaw overnight and quickly rolled out a fix.
+[Read more](https://www.indiatoday.in/technology/news/story/github-patches-flaw-that-could-have-let-hackers-compromise-some-actions-workflows-3072453-2026-12-31)
 
 
 
-Last updated: 2026-12-31 07:36:46
+Last updated: 2026-12-31 19:40:32
