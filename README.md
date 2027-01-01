@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## GitHub patches flaw that could have let hackers compromise some Actions workflows
-GitHub had a close call with a security flaw that could have let hackers get into some developer projects. The company says it spotted the flaw overnight and quickly rolled out a fix.
-[Read more](https://www.indiatoday.in/technology/news/story/github-patches-flaw-that-could-have-let-hackers-compromise-some-actions-workflows-3072453-2026-12-31)
+## California is forcing wealthy enclaves to make room for housing
+A Silicon Valley developer spent more than two years trying to build a 39-story tower in Menlo Park, where no building rises above 11 stories.
+[Read more](https://www.latimes.com/business/story/2026-12-31/california-is-forcing-wealthy-enclaves-to-make-room-for-housing)
 
 
 
-Last updated: 2026-12-31 19:40:32
+Last updated: 2027-01-01 07:48:51
