@@ -2,10 +2,10 @@
 
 [![Update README with Latest Tech News](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml/badge.svg)](https://github.com/tcdtist/daily-tech-digest/actions/workflows/main.yml)
 
-## Serai Residences Islamabad: Exploring a New Residential Investment Opportunity
-Choosing the right property requires a combination of research, financial planning, and understanding the developer's commitments. With Y7
-[Read more](https://techbullion.com/serai-residences-islamabad-exploring-a-new-residential-investment-opportunity/)
+## A 1996 PlayStation 1 Masterpiece Is Finally Getting An Official Remaster
+A classic atmospheric first-person shooter from 1996 is getting an official remake in 2027 by a developer with a great track record of remasters.
+[Read more](https://screenrant.com/1996-playstation-ps1-alien-remake/)
 
 
 
-Last updated: 2027-01-01 19:38:16
+Last updated: 2027-01-02 07:25:38
